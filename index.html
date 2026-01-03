@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Máy tính cầm tay</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- Khung máy tính -->
+  <div class="calculator">
+
+    <!-- Màn hình hiển thị -->
+    <div id="display" class="display">0</div>
+
+    <!-- Khu vực nút bấm -->
+    <div class="buttons">
+
+      <!-- Hàng 1 -->
+      <button class="gray" onclick="clearAll()">C</button>
+      <button class="gray" onclick="clearOne()">CE</button>
+      <button class="gray" onclick="inputOperator('%')">%</button>
+      <button class="div" onclick="inputOperator('/')">÷</button>
+
+      <!-- Hàng 2 -->
+      <button onclick="inputNumber('7')">7</button>
+      <button onclick="inputNumber('8')">8</button>
+      <button onclick="inputNumber('9')">9</button>
+      <button class="mul" onclick="inputOperator('*')">×</button>
+
+      <!-- Hàng 3 -->
+      <button onclick="inputNumber('4')">4</button>
+      <button onclick="inputNumber('5')">5</button>
+      <button onclick="inputNumber('6')">6</button>
+      <button class="sub" onclick="inputOperator('-')">−</button>
+
+      <!-- Hàng 4 -->
+      <button onclick="inputNumber('1')">1</button>
+      <button onclick="inputNumber('2')">2</button>
+      <button onclick="inputNumber('3')">3</button>
+      <button class="add" onclick="inputOperator('+')">+</button>
+
+      <!-- Hàng 5 -->
+      <button class="zero" onclick="inputNumber('0')">0</button>
+      <button class="equal" onclick="calculate()">=</button>
+
+    </div>
+  </div>
+
+  <!-- Link JS -->
+  <script src="script.js"></script>
+</body>
+</html>

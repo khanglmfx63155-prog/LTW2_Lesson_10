@@ -1,0 +1,92 @@
+/* Căn giữa máy tính */
+body {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+/* Khung máy tính */
+.calculator {
+  width: 280px;
+  background: #eeeeee;
+  padding: 15px;
+  border-radius: 12px;
+
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 10px;
+}
+
+/* Màn hình hiển thị */
+.display {
+  background: #ffffff;
+  font-size: 30px;
+  text-align: right;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Grid các nút */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Nút chung */
+button {
+  height: 55px;
+  font-size: 18px;
+  border: none;
+  border-radius: 50%;
+  background: #e0e0e0; /* nút số */
+  cursor: pointer;
+}
+
+/* Hiệu ứng hover */
+button:hover {
+  opacity: 0.8;
+}
+
+/* Nút xám (C, CE, %) */
+.gray {
+  background: #d6d6d6;
+}
+
+/* Phép chia */
+.div {
+  background: #45c4b0;
+  color: white;
+}
+
+/* Phép nhân */
+.mul {
+  background: #f5a623;
+  color: white;
+}
+
+/* Phép trừ */
+.sub {
+  background: #f28b82;
+  color: white;
+}
+
+/* Phép cộng */
+.add {
+  background: #7c8df5;
+  color: white;
+}
+
+/* Dấu = */
+.equal {
+  background: #9b7fd6;
+  color: white;
+}
+
+/* Nút 0 dài */
+.zero {
+  grid-column: span 3;
+  border-radius: 30px;
+}
